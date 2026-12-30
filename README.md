@@ -1,6 +1,6 @@
 # DSA01 Assignment 1 - Smart-Parking Wallet System
-Name:
-Register number:
+Name:PREETHIKA M
+Register number:192511216
 Compiler and version: (run g++ --version)
 
 ## Build and run
